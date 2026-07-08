@@ -3,15 +3,17 @@
 ### About me
 Hi, I'm Pol || พล || 鵬 (Paul if anglicised).
 
-Lead Software Engineer (Backend) at Incubit/Tektome. (Tektome GitHub account [here](https://github.com/paul-lim-tt))  
-Ex Section Manager in AI, Data & Cloud Engineering at Banpu PLC.  
-And a part-time Full-Stack Web Developer. (Available for consultation)  
+### Experience
+- Lead Software Engineer (Backend) at Incubit/Tektome. (Tektome GitHub account [here](https://github.com/paul-lim-tt))  
+- Section Manager in AI, Data & Cloud Engineering Department (AI Engineer) at Banpu PLC.  
+- Data Engineer at Adastra Thailand Co., Ltd.  
+
+And a part-time Full-Stack Developer. (Available for consultation)  
 
 My professional interests lie in AI, Natural Language Processing, Web & Graph Technology, High-Performance Computing and Security / Language, Linguistic and Etymology.
 
-Professionally code in: [![TypeScript][tsURL]][tsLink], [![Python][pyURL]][pyLink]  
-As hobby: [![Elixir][exURL]][exLink], [![Ruby][rbURL]][rbLink]  
-Currently learning: [![Rust][rsURL]][rsLink], [![Haskell][hsURL]][hsLink]
+Professionally code in: [![Python][pyURL]][pyLink] [![TypeScript][tsURL]][tsLink]  
+As hobby: [![Elixir][exURL]][exLink] [![Ruby][rbURL]][rbLink] [![Rust][rsURL]][rsLink] [![Haskell][hsURL]][hsLink]  
 
 Feel free to contact me 👋  
 [My resume](https://lxze.me/resume)
@@ -29,11 +31,15 @@ Feel free to contact me 👋
 	- [Github Repository](https://github.com/LXZE/DL_SA)
 	- For the paper, feel free to request via E-mail.
 
-[![Mastodon Follow][mastodonShieldsURL]](https://mastodon.in.th/@AZI1MOV) [![Twitter: LXZE][twitterShieldsURL]](https://twitter.com/LXZE) [![visitor badge][visitorShieldsURL]](https://github.com/LXZE/visitor-badge)  
+[![Bluesky: AZI1MOV][blueskyShieldURL]](https://bsky.app/profile/azi1mov.lxze.me) [![Twitter: LXZE][twitterShieldsURL]](https://twitter.com/LXZE) [![visitor badge][visitorShieldsURL]](https://github.com/LXZE/visitor-badge)  
 [![Languages](https://github-readme-stats-phi-brown.vercel.app/api/top-langs/?username=LXZE&layout=compact&langs_count=10&hide_border=true&theme=slateorange)](https://github.com/LXZE)
 
-[mastodonShieldsURL]: https://img.shields.io/mastodon/follow/000015178?domain=https%3A%2F%2Fmastodon.in.th%2F&style=social
 [twitterShieldsURL]: https://img.shields.io/twitter/follow/LXZE?style=social
+<!-- [blueskyShieldURL]: https://img.shields.io/badge/Bluesky-1185FE?logo=bluesky&logoColor=fff&style=flat -->
+[blueskyShieldURL]: https://img.shields.io/bluesky/followers/azi1mov.lxze.me?logo=bluesky&logoColor=fff&style=flat&label=@AZI1MOV.lxze.me
+
+[mastodonShieldsURL]: https://img.shields.io/mastodon/follow/000015178?domain=https%3A%2F%2Fmastodon.in.th%2F&style=social
+
 [visitorShieldsURL]: https://badge.lxze.me/?key=1q2w3f4p
 
 [tsURL]: https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white
